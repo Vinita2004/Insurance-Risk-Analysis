@@ -49,6 +49,6 @@ The findings can help insurance companies:
 This project demonstrates the practical application of data analytics in the insurance and financial services sector. It highlights how transforming raw data into meaningful insights can support effective risk assessment, improve decision-making, and contribute to better insurance risk management.
 
 ## Author
-**Vinita Balla**
+**Balla Vinita**
 
 MBA – Finance
