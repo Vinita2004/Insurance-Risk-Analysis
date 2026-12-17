@@ -52,3 +52,5 @@ This project demonstrates the practical application of data analytics in the ins
 **Balla Vinita**
 
 MBA – Finance
+
+<img src="https://github.com/Vinita2004/Insurance-Risk-Analysis/blob/a6c5774b5a01717f80247d873204e790733bb387/DashBoard%20SS.png" width="600">
